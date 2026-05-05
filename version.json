@@ -1,0 +1,8 @@
+{
+  "latest_build": 0.3,
+  "min_supported_build": 0.2,
+  "latest_version": "0.3",
+  "update_message": "Existe uma nova versao disponivel.",
+  "force_message": "Esta versao nao e mais suportada. Atualize para continuar.",
+  "download_url": "https://seusite.com/app-release.apk"
+}
